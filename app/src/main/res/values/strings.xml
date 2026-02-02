@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">APK Installer</string>
+    <string name="loading">Loading apps…</string>
+    <string name="install">Install</string>
+    <string name="open_settings">Allow installs from this source</string>
+    <string name="installing">Downloading…</string>
+    <string name="fetch_failed">Failed to load apps. Check your server URL.</string>
+    <string name="retry">Retry</string>
+</resources>
